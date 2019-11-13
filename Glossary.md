@@ -1,0 +1,4 @@
+- Course: A module students can enroll in, as defined by the Studienreferat 
+- Lecture: A session held with all attending students in one room
+- In-lecture sth.: An event happening in a lecture
+- Out-of-lecture sth.: An event happening outside a lecture
