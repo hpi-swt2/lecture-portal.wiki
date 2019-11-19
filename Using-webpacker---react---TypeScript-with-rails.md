@@ -25,4 +25,6 @@ rails g react:component HelloWorld greeting:string --ts
 
 ```
 Import it into some html.erb view:
-> <%= react_component("HelloWorld", { greeting: "Hello from react-rails." }) %>
+> <%= react_component("HelloWorld", { greeting: "Hello from react-rails." }) %>  
+
+Working example: https://github.com/swt2-intro-exercise/rails-exercise-19-WorldofJARcraft/tree/ts
