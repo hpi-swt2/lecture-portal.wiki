@@ -4,4 +4,6 @@
 
 - Create a feature branch for each user story/issue. If the user story requires a lot of changes feel free to create subbranches of this feature branch.
 
-- Each issue assigned to a team need to be tagged with the team specific tag.
+- Each issue assigned to a team needs to be tagged with the team-specific tag.
+
+- Look at the chart below for the common git workflow.
