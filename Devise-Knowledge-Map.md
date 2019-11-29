@@ -17,7 +17,6 @@ To test the example code mentioned in the section above, you must make sure to f
 This can be done by e.g.
 ```
 def login_student
-    @request.env["devise.mapping"] = Devise.mappings[:user]
     user = FactoryBot.create(:user, :student)
     sign_in(user, scope: :user)
 end
