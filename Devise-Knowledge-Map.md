@@ -29,7 +29,17 @@ it "does not redirect for student" do
       expect(response).to redirect_to(lectures_url)
 end
 ```
-A few examples can be found in `spec\features\user_edit_spec.rb`
+A few examples can be found in `spec\features\user_edit_spec.rb.
+
+However, as seen in `lectures_controller_spec.rb, tags can help easily executung login_xy for you. You add tags by adding the tag like
+it "a test case"**, :tag** do
+and access it in e.g. a before each like
+before(:each) do |test|
+    if test.metadata[:tag]
+      ...
+    end
+  end
+to execute action dependent on the tag.
 
 ## Display Text With i18n
 Devise uses [i18n](http://devise.plataformatec.com.br/#i18n) which helps displaying text in several translations. So if you have a button that should display _"Update"_, the correct way of embedding the text is by using `t('.update')`:
