@@ -16,3 +16,6 @@ en:
 
 #### 24.11.19
 The certain t('sth') you can find in views are part of I18n and look up a translated text with the corresponding name in config >> locales
+
+#### 05.12.19
+When the db migration fails in ruby with something mentioned like "method does not exist for nil class" `rails db:reset` helps by migrating everything from the start.
