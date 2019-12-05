@@ -31,14 +31,18 @@ end
 ```
 A few examples can be found in `spec\features\user_edit_spec.rb.
 
-However, as seen in `lectures_controller_spec.rb, tags can help easily executung login_xy for you. You add tags by adding the tag like
-it "a test case"**, :tag** do
-and access it in e.g. a before each like
+However, as seen in `lectures_controller_spec.rb`, tags can help easily executung login_xy for you. You add tags with  
+```
+it "a test case which should perform certain actions based on the tag", :logged_student do
+```
+and access it in e.g. a before each like  
+```
 before(:each) do |test|
-    if test.metadata[:tag]
-      ...
+    if test.metadata[:logged_student]
+      login_student
     end
   end
+```
 to execute action dependent on the tag.
 
 ## Display Text With i18n
