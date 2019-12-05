@@ -4,7 +4,7 @@ Our current definition of done is:
     - Abgenommene features sollten live auf Heroku laufen
 - ER-Diagramm erweitert
 - UI ist mit Mockup konform
-- User kommt nicht direkt mit errors/crashes in Kontakt
+- Error handling existss
 
 
 
