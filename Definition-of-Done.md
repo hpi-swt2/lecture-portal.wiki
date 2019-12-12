@@ -2,7 +2,7 @@ Our current definition of done is:
 - Merged & deployed
     - Merge und Abnahme auf dev; dann release branch, nach Abnahme durch Kunden auf master
     - Abgenommene features sollten live auf Heroku laufen
-- ER-Diagramm erweitert
+- Klassendiagramm-Diagramm erweitert (früheres ER-Diagramm)
 - UI ist mit Mockup konform
 - Error handling exists
 
