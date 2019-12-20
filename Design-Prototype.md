@@ -1,1 +1,0 @@
-Der Design Prorotyp ist unter: https://www.figma.com/file/78SUuNyEDnrKGGeJPmvnmp/ für jeden zugänglich. Bearbeiten können ihn aber nur die Design Leads und POs
