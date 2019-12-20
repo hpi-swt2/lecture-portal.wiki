@@ -19,3 +19,9 @@ The certain t('sth') you can find in views are part of I18n and look up a transl
 
 #### 05.12.19
 When the db migration fails in ruby with something mentioned like "method does not exist for nil class" `rails db:reset` helps by migrating everything from the start.
+
+#### 20.12.19
+You can get access to heroku postgres like this:
+```bash
+heroku run "ruby ./bin/rails dbconsole" -a hpi-lectureportal-dev
+```
