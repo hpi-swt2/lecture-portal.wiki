@@ -1,6 +1,6 @@
 **Funktional:**
 
-Der Funktionale Prototyp ist unter: https://www.figma.com/file/78SUuNyEDnrKGGeJPmvnmp/ für jeden zugänglich. Bearbeiten können ihn aber nur die Design Leads und POs.
+Der Funktionale Prototyp ist [HIER](https://www.figma.com/file/6yo4FXp2lLtE4uZvI0lsFr/Paper-Prototype?node-id=0%3A1) für jeden zugänglich. Bearbeiten können ihn aber nur die Design Leads und POs.
 
 **Design:**
 
